@@ -1,0 +1,175 @@
+# Product Recall & Traceability Dashboard
+
+## Overview
+
+The Product Recall & Traceability Dashboard is an interactive Power BI solution designed to enhance product quality monitoring, recall management, traceability investigations, and expiry risk assessment.
+
+The dashboard enables stakeholders to quickly identify affected products, trace product movement across the supply chain, monitor expiry status, and make data-driven decisions during quality incidents and product recalls.
+
+---
+
+## Business Problem
+
+Product recalls and quality incidents can result in significant financial losses, regulatory risks, and reputational damage. Organisations require a centralised platform that enables:
+
+* Rapid identification of affected products and batches.
+* End-to-end product traceability.
+* Efficient recall investigations.
+* Proactive monitoring of product expiry dates.
+* Executive-level visibility into key quality metrics.
+
+This dashboard was developed to address these challenges through interactive reporting and visualisation.
+
+---
+
+## Dashboard Structure
+
+### Page 1: Executive KPI Dashboard
+
+This page provides a high-level overview of key metrics related to product quality, traceability, and recall readiness.
+
+#### Key Features
+
+* Total Products Tracked
+* Total Batches Available
+* Recall Cases
+* Products Under Investigation
+* Expiry Risk Indicators
+* Quality Performance Metrics
+* Interactive Filters and Drill-through Capabilities
+
+#### Business Value
+
+Provides management with a quick snapshot of operational and quality performance.
+
+---
+
+### Page 2: Traceability & Recall Investigation
+
+This page enables users to investigate products and trace their movement throughout the supply chain.
+
+#### Key Features
+
+* Product Search Functionality
+* Batch/Lot Tracking
+* Manufacturing Information
+* Distribution Tracking
+* Recall Impact Assessment
+* Product Movement History
+
+#### Business Value
+
+Supports faster root-cause analysis and recall execution by providing complete product traceability.
+
+---
+
+### Page 3: Expiry Monitoring Dashboard
+
+This page focuses on identifying products approaching expiry and monitoring inventory health.
+
+#### Key Features
+
+* Expiry Status Monitoring
+* Products Near Expiry
+* Expired Product Identification
+* Shelf-Life Analysis
+* Inventory Risk Assessment
+
+#### Business Value
+
+Helps reduce product waste, improve inventory management, and prevent expired products from reaching customers.
+
+---
+
+## Tools & Technologies Used
+
+* Power BI
+* Power Query
+* DAX
+* Data Modelling
+* Data Visualisation
+* Microsoft Excel
+* Supply Chain Analytics
+* Quality Assurance Analytics
+
+---
+
+## Skills Demonstrated
+
+* Data Cleaning and Transformation
+* Data Modelling
+* DAX Calculations
+* KPI Development
+* Dashboard Design
+* Supply Chain Traceability Analysis
+* Product Recall Investigation
+* Inventory Monitoring
+* Business Intelligence Reporting
+
+---
+
+## Key Benefits
+
+* Faster Recall Investigations
+* Improved Product Traceability
+* Enhanced Regulatory Compliance
+* Better Inventory Control
+* Reduced Expiry-Related Losses
+* Executive-Level Decision Support
+
+---
+
+## Future Improvements
+
+Potential enhancements include:
+
+* Real-time ERP Integration
+* Automated Recall Alerts
+* Predictive Expiry Analytics
+* Supplier Quality Performance Tracking
+* Mobile Dashboard Optimisation
+* Email Notification Automation
+
+---
+
+## Repository Contents
+
+```text
+├── Product Recall & Traceability Dashboard. pbix
+├── Dataset
+├── Dashboard Screenshots
+├── README.md
+└── Documentation
+```
+
+---
+
+## Dashboard Preview
+
+(Add screenshots of the three dashboard pages here)
+
+### Executive KPI Dashboard
+
+[Insert Screenshot]
+
+### Traceability & Recall Investigation
+
+[Insert Screenshot]
+
+### Expiry Monitoring Dashboard
+
+[Insert Screenshot]
+
+---
+
+## Author
+
+Adeyemi Victor 
+
+Data Analyst | Business Intelligence Analyst
+
+### Connect With Me
+
+LinkedIn: [https://www.linkedin.com/in/adeyemi-victor-o/]
+
+Email: [adeyemivictor091@gmail.com]
